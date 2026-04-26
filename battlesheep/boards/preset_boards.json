@@ -1,0 +1,260 @@
+[
+  {
+    "id": "B01",
+    "name": "Hexagon_S3",
+    "base": {
+      "type": "hex_radius",
+      "radius": 2
+    },
+    "holes": []
+  },
+  {
+    "id": "B02",
+    "name": "Hexagon_S5",
+    "base": {
+      "type": "hex_radius",
+      "radius": 4
+    },
+    "holes": []
+  },
+  {
+    "id": "B03",
+    "name": "Irregular_S5_holes_1",
+    "base": {
+      "type": "hex_radius",
+      "radius": 4
+    },
+    "holes": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "B04",
+    "name": "Irregular_S5_holes_2",
+    "base": {
+      "type": "hex_radius",
+      "radius": 4
+    },
+    "holes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ]
+    ]
+  },
+  {
+    "id": "B05",
+    "name": "Irregular_S5_holes_3",
+    "base": {
+      "type": "hex_radius",
+      "radius": 4
+    },
+    "holes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "B06",
+    "name": "Irregular_S5_holes_4",
+    "base": {
+      "type": "hex_radius",
+      "radius": 4
+    },
+    "holes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        2,
+        -2
+      ]
+    ]
+  },
+  {
+    "id": "B07",
+    "name": "Irregular_S5_holes_5",
+    "base": {
+      "type": "hex_radius",
+      "radius": 4
+    },
+    "holes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "B08",
+    "name": "Irregular_S5_holes_6",
+    "base": {
+      "type": "hex_radius",
+      "radius": 4
+    },
+    "holes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "B09",
+    "name": "Irregular_S5_holes_9",
+    "base": {
+      "type": "hex_radius",
+      "radius": 4
+    },
+    "holes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "B10",
+    "name": "Irregular_S5_holes_10",
+    "base": {
+      "type": "hex_radius",
+      "radius": 4
+    },
+    "holes": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        -1,
+        -2
+      ]
+    ]
+  }
+]
